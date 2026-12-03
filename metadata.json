@@ -1,0 +1,6 @@
+{
+  "name": "CIME Cricket League — Player Auction",
+  "description": "Official IPL-style live player auction management platform for CIME Cricket League (CCL), MCA 1st Year, College of IT & Management Education, Bhubaneswar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
